@@ -1,0 +1,27 @@
+{
+  "_schema_version": "2.0.0",
+  "cognition": {
+    "confidence": 1.0,
+    "rationale": "Policy attestation logged for Q2 2026 governance review. No operational action taken; this record captures the governance event."
+  },
+  "context": {
+    "policy_version": "v3.1.0",
+    "review_cycle": "Q2-2026"
+  },
+  "governance": {
+    "audit_trail": [
+      {
+        "actor": "access-governor",
+        "event": "DECISION_CREATED",
+        "timestamp_utc": "2026-05-29T10:00:00.000001+00:00"
+      }
+    ]
+  },
+  "identity": {
+    "model_version": "v1.0.0",
+    "policy_hash": "1e385eda7f874ffe9dbdf7d11592e2636ee1b50bf715623c76d40601b47bb9ff"
+  },
+  "record_id": "4f6ca6a8-ce3c-49f3-ac48-60c9acf5d2dc",
+  "record_type": "DECISION",
+  "timestamp_utc": "2026-05-29T10:00:00.000001+00:00"
+}

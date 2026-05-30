@@ -1,0 +1,22 @@
+{
+  "_schema_version": "2.0.0",
+  "governance": {
+    "audit_trail": [
+      {
+        "actor": "allocation-governor",
+        "event": "OUTCOME_LOGGED",
+        "timestamp_utc": "2026-05-30T02:39:01.890738+00:00"
+      }
+    ]
+  },
+  "outcome_status": "FINAL",
+  "outcomes": {
+    "actual_result": 0.021,
+    "delta_from_expected": -0.159,
+    "realized_at": "2026-05-30T02:39:01.890738+00:00"
+  },
+  "parent_id": "8cd45f02-1c5f-40df-9bb2-38926ca9e970",
+  "record_id": "d7efb55a-869e-42c8-a1ed-b24d74709c03",
+  "record_type": "OUTCOME",
+  "timestamp_utc": "2026-05-30T02:39:01.890738+00:00"
+}
